@@ -1,8 +1,8 @@
-\# Customer Feedback Sentiment Analysis
+# Customer Feedback Sentiment Analysis
 
 
 
-\## Project Overview
+## Project Overview
 
 
 
@@ -12,9 +12,12 @@ This project analyzes customer reviews from a Women's Clothing E-Commerce datase
 
 The project uses Python, SQL, and Power BI to clean, analyze, and visualize customer feedback.
 
+### Dashboard Preview
+
+![Customer Feedback Sentiment Dashboard](customer_feedback_sentiment_dashboard.png)
 
 
-\## Objectives
+## Objectives
 
 
 
@@ -32,7 +35,7 @@ The project uses Python, SQL, and Power BI to clean, analyze, and visualize cust
 
 
 
-\## Technologies Used
+## Technologies Used
 
 
 
@@ -56,7 +59,7 @@ The project uses Python, SQL, and Power BI to clean, analyze, and visualize cust
 
 
 
-\## Dataset Information
+## Dataset Information
 
 
 
@@ -74,7 +77,7 @@ The project uses the Women's Clothing E-Commerce Reviews dataset.
 
 
 
-\## Python Analysis
+## Python Analysis
 
 
 
@@ -96,7 +99,7 @@ Python was used for:
 
 
 
-\## Sentiment Analysis Results
+## Sentiment Analysis Results
 
 
 
@@ -116,7 +119,7 @@ The final dataset contains 22,641 customer reviews.
 
 
 
-\## SQL Analysis
+## SQL Analysis
 
 
 
@@ -140,7 +143,7 @@ MySQL was used to analyze:
 
 
 
-\## Power BI Dashboard
+## Power BI Dashboard
 
 
 
@@ -168,7 +171,7 @@ The interactive dashboard includes:
 
 
 
-\### Dashboard Preview
+### Dashboard Preview
 
 
 
@@ -176,7 +179,7 @@ The interactive dashboard includes:
 
 
 
-\## Key Insights
+## Key Insights
 
 
 
@@ -192,7 +195,7 @@ The interactive dashboard includes:
 
 
 
-\## Project Structure
+## Project Structure
 
 
 
@@ -214,9 +217,7 @@ Customer\_Feedback\_Sentiment/
 
 
 
-\## Conclusion
-
-
+## Conclusion
 
 This project demonstrates how Python, SQL, and Power BI can be used together to analyze customer feedback, understand sentiment, identify customer satisfaction patterns, and create an interactive business intelligence dashboard.
 
